@@ -1,0 +1,11 @@
+{
+  "code": 1,
+  "name": "1.0.1",
+  "notes": "漫步 v1：直接設定步數、設定引導、線上差分更新",
+  "apk": {
+    "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.1/manbu-c1-v1.0.1.apk",
+    "size": 21874698,
+    "sha256": "3d0bd69027c517c30f3c4b8b8908019b6b5a20f6d11fde91ee7e2f60f54db443"
+  },
+  "patches": {}
+}
