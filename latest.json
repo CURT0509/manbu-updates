@@ -1,17 +1,22 @@
 {
-  "code": 2,
-  "name": "1.0.2",
-  "notes": "新增商店版（AdMob 廣告），自用版維持無廣告",
+  "code": 3,
+  "name": "1.0.3",
+  "notes": "商店版換成正式 AdMob 廣告編號",
   "apk": {
-    "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.2/manbu-c2-v1.0.2.apk",
+    "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.3/manbu-c3-v1.0.3.apk",
     "size": 21874698,
-    "sha256": "6765e21f93b556701f6399ebd8e23a7deec7369129f28edab2f407d3c20fbc11"
+    "sha256": "3699e7081c90b5a374c0da41c53c6ea6fa2888e852e28a486da7a41c14dd3371"
   },
   "patches": {
     "1": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.2/manbu-c1-to-c2.patch",
-      "size": 1973338,
-      "sha256": "444db0f41cf00aed0056c92e7983affb06bb8189372cd5f267e0d29ff6fc8393"
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.3/manbu-c1-to-c3.patch",
+      "size": 1973183,
+      "sha256": "9cdb532be9134f1f1f81ce82b4a516d44838118dd3a4338becea8290fb77d5a8"
+    },
+    "2": {
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.3/manbu-c2-to-c3.patch",
+      "size": 12437,
+      "sha256": "bc894909646cc826b5fad4e786051a74e26dd3d4b0695a154e223bb13471f2de"
     }
   }
 }
