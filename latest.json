@@ -1,27 +1,27 @@
 {
-  "code": 5,
-  "name": "1.0.5",
-  "notes": "修正主畫面按鈕文字：+10,000 和時間按鈕不再被截斷或換行，字太大時自動縮小",
+  "code": 6,
+  "name": "1.0.6",
+  "notes": "新版設定步數：三步驟、確認視窗、自訂時間、倒數計時與介面重新設計",
   "apk": {
-    "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.5/manbu-c5-v1.0.5.apk",
-    "size": 22811857,
-    "sha256": "5a7f4ef33fefc87fc0376ef2a1fe07e222b031307bfa1b31fb6c6a1189f7d722"
+    "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.6/manbu-c6-v1.0.6.apk",
+    "size": 22877397,
+    "sha256": "a7ff566816d7810f39107aa9788f03da2994fc890bdb0719bc3f566efad403bd"
   },
   "patches": {
-    "2": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.5/manbu-c2-to-c5.patch",
-      "size": 4708870,
-      "sha256": "f78b10483b00c3a5f04ef16c53c522f490827bad52a4dc5181952e4552ca0734"
-    },
     "3": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.5/manbu-c3-to-c5.patch",
-      "size": 4708891,
-      "sha256": "abc41a35c28236dcd627bb700ce2f04b57234a4ec243c7888814a808e770f3aa"
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.6/manbu-c3-to-c6.patch",
+      "size": 4738200,
+      "sha256": "1bcc77cb9d340982b941deaefe78736116dc4a4ca2abf56e26d5a3281b339fcd"
     },
     "4": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.5/manbu-c4-to-c5.patch",
-      "size": 2233324,
-      "sha256": "5ddf6f016c0bfcd281445f526ad1c59704027c86af08324a6e45d7027fd6fadc"
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.6/manbu-c4-to-c6.patch",
+      "size": 2267691,
+      "sha256": "3cb47b4517c7a329039bcb9bc9a1a41879bfde457ec3466ff881507fc2ee6d75"
+    },
+    "5": {
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.6/manbu-c5-to-c6.patch",
+      "size": 2266699,
+      "sha256": "8d849f4459be4f5b5aa9cafa79ffacfb3d131c727640bffc2b9fb7c466516932"
     }
   }
 }
