@@ -1,27 +1,27 @@
 {
-  "code": 4,
-  "name": "1.0.4",
-  "notes": "新增安全模式：增加的步數在設定時間內分批加入",
+  "code": 5,
+  "name": "1.0.5",
+  "notes": "修正主畫面按鈕文字：+10,000 和時間按鈕不再被截斷或換行，字太大時自動縮小",
   "apk": {
-    "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.4/manbu-c4-v1.0.4.apk",
-    "size": 22811861,
-    "sha256": "567c435b93185a7a85932e7f550971c2de9b579432ec0062c2ad4a5fa36ac0e5"
+    "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.5/manbu-c5-v1.0.5.apk",
+    "size": 22811857,
+    "sha256": "5a7f4ef33fefc87fc0376ef2a1fe07e222b031307bfa1b31fb6c6a1189f7d722"
   },
   "patches": {
-    "1": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.4/manbu-c1-to-c4.patch",
-      "size": 4707857,
-      "sha256": "a8f6cffc45f5cdc7980ba94188573473842970a5f62f90afbb7501aac3c20a47"
-    },
     "2": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.4/manbu-c2-to-c4.patch",
-      "size": 4704951,
-      "sha256": "4aa4bd8fcbfd200775257afb481da606a78c06466bd08a26e3a1e3ce2130fcff"
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.5/manbu-c2-to-c5.patch",
+      "size": 4708870,
+      "sha256": "f78b10483b00c3a5f04ef16c53c522f490827bad52a4dc5181952e4552ca0734"
     },
     "3": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.4/manbu-c3-to-c4.patch",
-      "size": 4704946,
-      "sha256": "d1dd722d680d72133e314ea931021e868c9733ce8ae5d87253c49e356307f6df"
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.5/manbu-c3-to-c5.patch",
+      "size": 4708891,
+      "sha256": "abc41a35c28236dcd627bb700ce2f04b57234a4ec243c7888814a808e770f3aa"
+    },
+    "4": {
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.5/manbu-c4-to-c5.patch",
+      "size": 2233324,
+      "sha256": "5ddf6f016c0bfcd281445f526ad1c59704027c86af08324a6e45d7027fd6fadc"
     }
   }
 }
