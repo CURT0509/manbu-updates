@@ -1,27 +1,27 @@
 {
-  "code": 6,
-  "name": "1.0.6",
-  "notes": "新版設定步數：三步驟、確認視窗、自訂時間、倒數計時與介面重新設計",
+  "code": 7,
+  "name": "1.0.7",
+  "notes": "修正慢慢加入卡住不加步數、漫步寫入顯示多 1",
   "apk": {
-    "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.6/manbu-c6-v1.0.6.apk",
-    "size": 22877397,
-    "sha256": "a7ff566816d7810f39107aa9788f03da2994fc890bdb0719bc3f566efad403bd"
+    "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.7/manbu-c7-v1.0.7.apk",
+    "size": 22877433,
+    "sha256": "9602c8275354db485e816ddae38e6c58fa9c4b1c1b8ca40fb40e67ec07e0d6f0"
   },
   "patches": {
-    "3": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.6/manbu-c3-to-c6.patch",
-      "size": 4738200,
-      "sha256": "1bcc77cb9d340982b941deaefe78736116dc4a4ca2abf56e26d5a3281b339fcd"
-    },
     "4": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.6/manbu-c4-to-c6.patch",
-      "size": 2267691,
-      "sha256": "3cb47b4517c7a329039bcb9bc9a1a41879bfde457ec3466ff881507fc2ee6d75"
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.7/manbu-c4-to-c7.patch",
+      "size": 2270641,
+      "sha256": "44a7c4d6087c16bf455ad3bd500a050bee33f861602f9ddb03dc785af98724de"
     },
     "5": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.6/manbu-c5-to-c6.patch",
-      "size": 2266699,
-      "sha256": "8d849f4459be4f5b5aa9cafa79ffacfb3d131c727640bffc2b9fb7c466516932"
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.7/manbu-c5-to-c7.patch",
+      "size": 2269128,
+      "sha256": "34a5f6e396b66965deee025abf59289eefb967137c723834a30e15a85fbd6382"
+    },
+    "6": {
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.7/manbu-c6-to-c7.patch",
+      "size": 2112808,
+      "sha256": "d39fee330001911659dc0fecd797ee507e7d10a15911b618be9c3abb22b928b8"
     }
   }
 }
