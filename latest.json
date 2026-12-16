@@ -1,27 +1,27 @@
 {
-  "code": 8,
-  "name": "1.0.8",
-  "notes": "慢慢加入顯示平均時速提示與交通工具彩蛋",
+  "code": 9,
+  "name": "1.0.9",
+  "notes": "時速強度條加上人物動作小圖示",
   "apk": {
-    "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.8/manbu-c8-v1.0.8.apk",
-    "size": 23239631,
-    "sha256": "547e7ba54e44056b3c79bb6a8a11b8abfb0e809b94e2b51e29686190e69cb52a"
+    "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.9/manbu-c9-v1.0.9.apk",
+    "size": 23256015,
+    "sha256": "c7e459c21f9f6d9d95bd77c5d4c5813844a927c8ee60ef61f4eb09ad80ffd2d9"
   },
   "patches": {
-    "5": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.8/manbu-c5-to-c8.patch",
-      "size": 2657576,
-      "sha256": "54753db0db9967efaae09c76c0ca1f3f081b2bbe109070e32517e9527fb86a8c"
-    },
     "6": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.8/manbu-c6-to-c8.patch",
-      "size": 2648934,
-      "sha256": "ba9a4e8c1d4818680ad4f728fc97f5cf2afaeefa2b6d5bbac24a49fd3e8e345e"
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.9/manbu-c6-to-c9.patch",
+      "size": 2650074,
+      "sha256": "3573e5f708cdecce3905b6021b62eaa1d6cad54f75b6d6714535629435d82cff"
     },
     "7": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.8/manbu-c7-to-c8.patch",
-      "size": 2644233,
-      "sha256": "7cd5f369dee017fb543a57a3fef6ac3396cfbfed79e550127233e979169f8a8d"
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.9/manbu-c7-to-c9.patch",
+      "size": 2647063,
+      "sha256": "7a49b7561688d1e7473b5fcaeb0c4605257b95f37e41d06dd718ba3907c1162b"
+    },
+    "8": {
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.9/manbu-c8-to-c9.patch",
+      "size": 2255432,
+      "sha256": "390c434a78a09074fda00bf60fd23254bee9848cc12a62ad2e7cedb04170d0a4"
     }
   }
 }
