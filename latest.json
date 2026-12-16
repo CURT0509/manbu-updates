@@ -1,27 +1,27 @@
 {
-  "code": 9,
-  "name": "1.0.9",
-  "notes": "時速強度條加上人物動作小圖示",
+  "code": 10,
+  "name": "1.0.10",
+  "notes": "騎單車速度加上紫色單車圖示",
   "apk": {
-    "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.9/manbu-c9-v1.0.9.apk",
-    "size": 23256015,
-    "sha256": "c7e459c21f9f6d9d95bd77c5d4c5813844a927c8ee60ef61f4eb09ad80ffd2d9"
+    "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.10/manbu-c10-v1.0.10.apk",
+    "size": 23256019,
+    "sha256": "3dbc5f74738ecfc4beda8b2a26c2a69ba1f0cb48e2e9f8b4c88acbe3546af8b0"
   },
   "patches": {
-    "6": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.9/manbu-c6-to-c9.patch",
-      "size": 2650074,
-      "sha256": "3573e5f708cdecce3905b6021b62eaa1d6cad54f75b6d6714535629435d82cff"
-    },
     "7": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.9/manbu-c7-to-c9.patch",
-      "size": 2647063,
-      "sha256": "7a49b7561688d1e7473b5fcaeb0c4605257b95f37e41d06dd718ba3907c1162b"
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.10/manbu-c7-to-c10.patch",
+      "size": 2649707,
+      "sha256": "949e9a87a221119ddcb17cb82b2c0642dc18f65d8dbd25db2a36be963e6d00ea"
     },
     "8": {
-      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.9/manbu-c8-to-c9.patch",
-      "size": 2255432,
-      "sha256": "390c434a78a09074fda00bf60fd23254bee9848cc12a62ad2e7cedb04170d0a4"
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.10/manbu-c8-to-c10.patch",
+      "size": 2259952,
+      "sha256": "163da609601712550b9f290d5735086eb42eefcd59ae25240ea624f905b767f5"
+    },
+    "9": {
+      "url": "https://github.com/CURT0509/manbu-updates/releases/download/v1.0.10/manbu-c9-to-c10.patch",
+      "size": 2219330,
+      "sha256": "e646afdad68d836524346dbb26ca4aa9086ec39c0b7d9bdff2ba32bc4f67af3d"
     }
   }
 }
